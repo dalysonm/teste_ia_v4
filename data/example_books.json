@@ -1,0 +1,162 @@
+[
+    {
+        "id": "B001",
+        "title": "1 _ V3",
+        "brand": "SAS",
+        "production_volume": 10,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K001"
+    },
+    {
+        "id": "B002",
+        "title": "2 _ V4",
+        "brand": "SAS",
+        "production_volume": 10,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K001"
+    },
+    {
+        "id": "B003",
+        "title": "3 _ V4",
+        "brand": "SAS",
+        "production_volume": 10,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K001"
+    },
+    {
+        "id": "B004",
+        "title": "4 _ V4",
+        "brand": "SAS",
+        "production_volume": 10,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K001"
+    },
+    {
+        "id": "B005",
+        "title": "5 _ V4",
+        "brand": "SAS",
+        "production_volume": 10,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K001"
+    },
+    {
+        "id": "B006",
+        "title": "6 _ V4",
+        "brand": "SAS",
+        "production_volume": 4000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K002"
+    },
+    {
+        "id": "B007",
+        "title": "7 _ V4",
+        "brand": "SAS",
+        "production_volume": 4000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K002"
+    },
+    {
+        "id": "B008",
+        "title": "8 _ V4",
+        "brand": "SAS",
+        "production_volume": 4000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K002"
+    },
+    {
+        "id": "B009",
+        "title": "9 _ V4",
+        "brand": "SAS",
+        "production_volume": 4000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K002"
+    },
+    {
+        "id": "B010",
+        "title": "10 _ V4",
+        "brand": "SAS",
+        "production_volume": 4000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K003"
+    },
+    {
+        "id": "B011",
+        "title": "11 _ V4",
+        "brand": "SAS",
+        "production_volume": 4000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K003"
+    },
+    {
+        "id": "B012",
+        "title": "12 _ V4",
+        "brand": "SAS",
+        "production_volume": 4000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K003"
+    },
+    {
+        "id": "B013",
+        "title": "13 _ V4",
+        "brand": "SAS",
+        "production_volume": 15000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K003"
+    },
+    {
+        "id": "B014",
+        "title": "14 _ V4",
+        "brand": "SAS",
+        "production_volume": 15000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K003"
+    },
+    {
+        "id": "B015",
+        "title": "15 _ V4",
+        "brand": "SAS",
+        "production_volume": 15000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K003"
+    },
+    {
+        "id": "B016",
+        "title": "16 _ V4",
+        "brand": "SAS",
+        "production_volume": 15000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K004"
+    },
+    {
+        "id": "B017",
+        "title": "17 _ V4",
+        "brand": "SAS",
+        "production_volume": 15000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K004"
+    },
+    {
+        "id": "B018",
+        "title": "18 _ V4",
+        "brand": "SAS",
+        "production_volume": 15000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K004"
+    },
+    {
+        "id": "B019",
+        "title": "19 _ V4",
+        "brand": "SAS",
+        "production_volume": 15000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K005"
+    },
+    {
+        "id": "B020",
+        "title": "20 _ V4",
+        "brand": "SAS",
+        "production_volume": 15000,
+        "available_printing_methods": ["digital", "plana"],
+        "kit_id": "K005"
+    }
+]

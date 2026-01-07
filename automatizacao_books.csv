@@ -1,0 +1,21 @@
+﻿id,title,brand,production_volume,available_printing_methods,kit_id
+1,1 _ V3,SAS,100,digital,K001
+2,2 _ V4,SAS,10,digital,K001
+3,3 _ V4,SAS,10,digital,K001
+4,4 _ V4,SAS,10,digital,K001
+5,5 _ V4,SAS,10,digital,K001
+6,6 _ V4,SAS,4000,plana,K002
+7,7 _ V4,SAS,4000,plana,K002
+8,8 _ V4,SAS,4000,plana,K002
+9,9 _ V4,SAS,4000,plana,K002
+10,10 _ V4,SAS,4000,plana,K003
+11,11 _ V4,SAS,4000,plana,K003
+12,12 _ V4,SAS,4000,plana,K003
+13,13 _ V4,SAS,15000,rotativa,K003
+14,14 _ V4,SAS,15000,rotativa,K003
+15,15 _ V4,SAS,15000,rotativa,K003
+16,16 _ V4,SAS,15000,rotativa,K004
+17,17 _ V4,SAS,15000,rotativa,K004
+18,18 _ V4,SAS,15000,rotativa,K004
+19,19 _ V4,SAS,15000,rotativa,K005
+20,20 _ V4,SAS,15000,rotativa,K005
